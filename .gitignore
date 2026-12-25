@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# Compiled binaries
+*.exe
+SudokuSolver/backend/sudoku_solver
+
+# OS / Editor
+.DS_Store
+Thumbs.db
